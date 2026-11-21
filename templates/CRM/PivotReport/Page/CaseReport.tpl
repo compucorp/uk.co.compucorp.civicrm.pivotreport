@@ -3,7 +3,7 @@
     CRM.$(function ($) {
       new CRM.PivotReport.PivotTable({
         'entityName': 'Case',
-        'cacheBuilt': {/literal}{$cacheBuilt|var_export:true}{literal},
+        'cacheBuilt': {/literal}{if $cacheBuilt}true{else}false{/if}{literal},
       });
     });
 </script>
