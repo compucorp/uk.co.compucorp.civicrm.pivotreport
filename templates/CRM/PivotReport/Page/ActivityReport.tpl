@@ -22,7 +22,7 @@
     CRM.$(function ($) {
       new CRM.PivotReport.PivotTable({
         'entityName': 'Activity',
-        'cacheBuilt': {/literal}{$cacheBuilt|var_export:true}{literal},
+        'cacheBuilt': {/literal}{if $cacheBuilt}true{else}false{/if}{literal},
         'filter': true,
         'filterField': 'Activity Date',
         'initialLoad': {
